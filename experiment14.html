@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Indian Cinema</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #0f0f0f;
+            color: #ffffff;
+        }
+
+        /* Header */
+        header {
+            background-color: #1c1c1c;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            color: #ff9800;
+            margin: 0;
+        }
+
+        nav a {
+            color: #ffffff;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ff9800;
+        }
+
+        /* Banner */
+        .banner {
+            padding: 70px 20px;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+            url('https://images.unsplash.com/photo-1517602302552-471fe67acf66');
+            background-size: cover;
+            background-position: center;
+            text-align: center;
+        }
+
+        .banner h2 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        .banner p {
+            font-size: 18px;
+            color: #cccccc;
+        }
+
+        /* Movies Section */
+        .movies {
+            padding: 40px 20px;
+        }
+
+        .movies h2 {
+            text-align: center;
+            color: #ff9800;
+            margin-bottom: 30px;
+        }
+
+        .movie-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .movie-card {
+            background-color: #1c1c1c;
+            border-radius: 10px;
+            overflow: hidden;
+            text-align: center;
+            box-shadow: 0 5px 10px rgba(0,0,0,0.6);
+        }
+
+        .movie-card img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+        }
+
+        .movie-card h3 {
+            margin: 10px 0 5px;
+        }
+
+        .movie-card p {
+            font-size: 14px;
+            color: #bbbbbb;
+            padding-bottom: 15px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #1c1c1c;
+            text-align: center;
+            padding: 15px;
+            font-size: 14px;
+            color: #aaaaaa;
+            margin-top: 30px;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            .banner h2 {
+                font-size: 26px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1> Indian Cinema</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="https://www.netflix.com/in/browse/genre/5480">Bollywood</a>
+        <a href="https://www.netflix.com/in/browse/genre/81404071">South Movies</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<section class="banner">
+    <h2>Welcome to Indian Cinema</h2>
+    <p>Explore the best of Bollywood & South Indian Movies</p>
+</section>
+
+<section class="movies">
+    <h2>Popular Indian Movies</h2>
+
+    <div class="movie-grid">
+
+        <div class="movie-card">
+            <img src="https://upload.wikimedia.org/wikipedia/en/d/d7/RRR_Poster.jpg" alt="RRR">
+            <h3>RRR</h3>
+            <p>Action • Drama • History</p>
+        </div>
+
+        <div class="movie-card">
+            <img src="https://m.media-amazon.com/images/S/pv-target-images/ef222e4c367082c8f94315fbf5b62d350547c5e2589a97f12d5414979c64a9fc.jpg" alt="KGF">
+            <h3>KGF Chapter 2</h3>
+            <p>Action • Thriller</p>
+        </div>
+
+        <div class="movie-card">
+            <img src="https://images.justwatch.com/poster/115370120/s718/3-idiots.jpg" alt="3 Idiots">
+            <h3>3 Idiots</h3>
+            <p>Comedy • Drama</p>
+        </div>
+
+        <div class="movie-card">
+            <img src="https://upload.wikimedia.org/wikipedia/en/thumb/5/5f/Baahubali_The_Beginning_poster.jpg/250px-Baahubali_The_Beginning_poster.jpg" alt="Baahubali">
+            <h3>Baahubali</h3>
+            <p>Action • Fantasy</p>
+        </div>
+
+        <div class="movie-card">
+            <img src="https://resizing.flixster.com/pgk7SHTEFR3NbWDlGMl4etn9rj4=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzVkNWFlYmQxLTkyYzktNGZiYi1iN2JiLTU1MGRlNTM4ZDc0My53ZWJw" alt="Dangal">
+            <h3>Dangal</h3>
+            <p>Sports • Biography</p>
+        </div>
+
+        <div class="movie-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3po7gVJQYLVrfAw-NV40D4aq7HRGRuMJAxA&s" alt="Pushpa">
+            <h3>Pushpa</h3>
+            <p>Action • Crime</p>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    © 2026 Indian Cinema | College Practical Project
+</footer>
+
+</body>
+</html>
